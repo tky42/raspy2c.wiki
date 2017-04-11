@@ -4,9 +4,9 @@
 
 * [Datasheet](http://www.st.com/content/ccc/resource/technical/document/datasheet/1e/3f/2a/d6/25/eb/48/46/DM00103319.pdf/files/DM00103319.pdf/jcr:content/translations/en.DM00103319.pdf)
 * Two I2C devices in one package: accelerometer/gyroscope and magnetometer
-* Addresses: `0x6a`,`0x6b` (XL/G); `0x1c`,`0x1e` (MAG)
+* Addresses: `0x6a`,`0x6b` (ACC/GYR); `0x1c`,`0x1e` (MAG)
 * Plenty features (interrupts; inactivity sensing; etc.)
-* Temperature sensor in XL/C device
+* Temperature sensor in ACC/GYR device
 
 Two device classes are implemented: `LSM9DS1_MAG` for the magnetometer and `LSM9DS1_ACC` or accelerometer/gyroscope.
 
