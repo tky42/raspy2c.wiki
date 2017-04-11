@@ -3,6 +3,7 @@
 ### Topics:
 * [I2c_device()](class-I2c_device)
 * [Cycles and groups](Cycles-and-groups)
+* [Suggestion](Where-to-start)
 
 ### Implemented devices:
 * [ADS1x15,4,3](ADS1x15,4,3)
