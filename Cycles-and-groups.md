@@ -1,4 +1,4 @@
-Groups and cycles are two meta-schemes commonly used in py2C.py.
+Groups and cycles are two meta-schemes commonly used in raspy2c.py.
 
 ### Cycles
 
